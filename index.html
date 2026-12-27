@@ -7,9 +7,10 @@
   <!-- Theme is applied before first paint to avoid a flash (theme.js manages it afterwards) -->
   <script>try{var t=localStorage.getItem("pf-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 
-  <title>Yash Agarwal — Java Developer &amp; CSE Student | Portfolio</title>
-  <meta name="description" content="Portfolio of Yash Agarwal, a Java Developer and B.Tech CSE (AI & Data Science) student at GLA University. Explore projects, skills, live GitHub and LeetCode stats, and resume.">
+  <title>Yash Agarwal | Java Developer Portfolio | GLA University, Agra</title>
+  <meta name="description" content="Yash Agarwal — Java Developer and B.Tech CSE (AI &amp; Data Science) student at GLA University, Agra. Portfolio with skills, certificates, live GitHub &amp; LeetCode stats, and resume.">
   <meta name="author" content="Yash Agarwal">
+  <meta name="keywords" content="Yash Agarwal, Yash Agarwal portfolio, Java Developer, GLA University, Agra, CSE, LeetCode, GitHub">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#121816">
   <link rel="canonical" href="https://yashagarwal5798.vercel.app/">
@@ -17,14 +18,14 @@
   <!-- Open Graph / social previews -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Yash Agarwal — Portfolio">
-  <meta property="og:title" content="Yash Agarwal — Java Developer &amp; CSE Student">
-  <meta property="og:description" content="Projects, skills, live coding stats and resume of a Java Developer &amp; CSE student.">
+  <meta property="og:title" content="Yash Agarwal | Java Developer Portfolio">
+  <meta property="og:description" content="Java Developer &amp; CSE student at GLA University, Agra. Skills, certificates, live coding stats, resume.">
   <meta property="og:url" content="https://yashagarwal5798.vercel.app/">
   <meta property="og:image" content="https://yashagarwal5798.vercel.app/assets/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Yash Agarwal — Java Developer &amp; CSE Student">
+  <meta name="twitter:title" content="Yash Agarwal | Java Developer Portfolio">
   <meta name="twitter:description" content="Projects, skills, live coding stats, certificates and resume.">
   <meta name="twitter:image" content="https://yashagarwal5798.vercel.app/assets/images/og-image.png">
 
@@ -39,10 +40,19 @@
     "@type": "Person",
     "name": "Yash Agarwal",
     "url": "https://yashagarwal5798.vercel.app/",
-    "image": "https://yashagarwal5798.vercel.app/assets/images/og-image.png",
+    "image": "https://yashagarwal5798.vercel.app/assets/images/yash-profile.jpg",
     "jobTitle": "Java Developer, B.Tech CSE Student",
-    "description": "Java Developer and B.Tech Computer Science student at GLA University, focused on DSA and software development.",
+    "description": "Java Developer and B.Tech Computer Science (AI & Data Science) student at GLA University, Agra.",
     "email": "mailto:yashagarwal0221@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Agra",
+      "addressCountry": "IN"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "GLA University"
+    },
     "sameAs": [
       "https://github.com/yashagarwal5798",
       "https://www.linkedin.com/in/yash-agarwal5798/",
@@ -102,6 +112,79 @@
       border-radius: inherit;
     }
   </style>
+
+  <style id="ach-split-style">
+    .ach-split {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin-top: 2rem;
+    }
+    @media (max-width: 768px) {
+      .ach-split { grid-template-columns: 1fr; }
+    }
+    .ach-panel {
+      background: var(--surface-subtle, rgba(240,235,227,0.04));
+      border: 1px solid var(--border, rgba(240,235,227,0.1));
+      border-radius: var(--radius-card, 20px);
+      padding: 1.5rem 1.35rem;
+    }
+    .ach-panel__title {
+      margin: 0 0 1rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text, #f0ebe3);
+    }
+    .ach-panel__list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .ach-panel__item {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.7rem 0.85rem;
+      border-radius: var(--radius-md, 12px);
+      background: var(--surface-strong, rgba(240,235,227,0.07));
+      color: var(--text, #f0ebe3);
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+    a.ach-panel__item:hover {
+      border-color: var(--blue-500, #4a7c59);
+      background: var(--glass, rgba(240,235,227,0.05));
+    }
+    .ach-panel__item--static {
+      cursor: default;
+    }
+    .ach-panel__main {
+      font-size: 0.95rem;
+      line-height: 1.45;
+      color: var(--text-muted, #9a958c);
+    }
+    .ach-panel__main strong {
+      color: var(--text, #f0ebe3);
+      font-weight: 600;
+    }
+    .ach-panel__go {
+      flex-shrink: 0;
+      color: var(--blue-400, #6b9b7a);
+      font-size: 0.95rem;
+      margin-top: 0.1rem;
+    }
+    .ach-panel__note {
+      margin: 1rem 0 0;
+      font-size: 0.8rem;
+      color: var(--text-muted, #9a958c);
+    }
+  </style>
+
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -274,127 +357,34 @@
 
 <section class="section projects" id="projects" aria-labelledby="projects-title" data-projects>
   <div class="container">
-
     <header class="section-header" data-reveal>
       <p class="section-eyebrow">Featured projects</p>
-      <h2 class="section-title" id="projects-title">Things I’ve <span class="gradient-text">built</span></h2>
-      <p class="section-subtitle">A selection of projects across Java, web development and machine learning — each one a lesson in shipping something real.</p>
+      <h2 class="section-title" id="projects-title">Things I've <span class="gradient-text">built</span></h2>
+      <p class="section-subtitle">Projects that show what I ship — from AI tools to full-stack apps.</p>
     </header>
-
-    <!-- Toolbar: filters + search -->
-    <div class="toolbar" data-reveal style="--i:1">
-      <div class="toolbar__filters" role="group" aria-label="Filter projects by category">
-        <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
-        <button class="chip" type="button" data-filter="java" aria-pressed="false">Java</button>
-        <button class="chip" type="button" data-filter="web" aria-pressed="false">Web</button>
-        <button class="chip" type="button" data-filter="ai" aria-pressed="false">AI</button>
-        <button class="chip" type="button" data-filter="ml" aria-pressed="false">ML</button>
-      </div>
-
-      <div class="search">
-        <label class="sr-only" for="project-search">Search projects</label>
-        <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-        <input class="search__input" id="project-search" type="search" placeholder="Search projects…" autocomplete="off" data-project-search>
-      </div>
-    </div>
-
-    <p class="projects__status" role="status" aria-live="polite" data-project-status></p>
-
     <ul class="projects__grid" role="list" data-project-grid>
 
-      <!-- Featured project -->
-      <li class="project-item project-item--featured" data-reveal style="--i:2"
-          data-category="web ai">
+      <li class="project-item project-item--featured" data-reveal style="--i:1" data-category="web ai">
         <article class="project project--featured">
-          <div class="project__media" style="--g1:#1d4ed8;--g2:#38bdf8">
-            <!-- Replace with: <img src="assets/images/yash-profile.jpg" alt="Campus Connect dashboard" loading="lazy" width="800" height="500"> -->
-            <svg class="project__art" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9l3 3-3 3M13 15h4"/></svg>
+          <div class="project__media" style="--g1:#2d5a3a;--g2:#c4785a">
+            <svg class="project__art" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg>
             <span class="project__badge">Featured</span>
           </div>
           <div class="project__body">
-            <h3 class="project__title">Project coming soon</h3>
-            <p class="project__desc">I'll add real projects here soon. Currently focused on DSA, Java, and learning.</p>
+            <h3 class="project__title">TrustShield AI</h3>
+            <p class="project__desc">AI-powered platform to detect deepfakes, phishing URLs, scam SMS, malicious QR codes, and AI voice scams. Digital Trust Score with explainable AI insights (Safe / Medium / High Risk).</p>
             <ul class="tags" role="list" aria-label="Tech stack">
-              <li>React</li><li>Node.js</li><li>Python</li><li>OpenAI API</li><li>MongoDB</li>
+              <li>Next.js</li><li>React</li><li>TypeScript</li><li>Python</li><li>FastAPI</li><li>MongoDB</li>
             </ul>
             <div class="project__actions">
-              <a class="btn btn--ghost btn--sm" href="https://github.com/yashagarwal5798/yashagarwal5798" target="_blank" rel="noopener noreferrer">
-                <svg class="btn__icon btn__icon--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
-                GitHub<span class="sr-only">: Campus Connect (opens in a new tab)</span>
-              </a>
-              <a class="btn btn--primary btn--sm" href="#projects" target="_blank" rel="noopener noreferrer">
-                Live Demo<span class="sr-only">: Campus Connect (opens in a new tab)</span>
-                <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
-              </a>
+              <a class="btn btn--primary btn--sm" href="https://trust-shield-ai-rust.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a class="btn btn--ghost btn--sm" href="https://github.com/yashagarwal5798" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
           </div>
         </article>
       </li>
 
-      <!-- Standard project: Java -->
-      <li class="project-item" data-reveal style="--i:3" data-category="java">
-        <article class="project">
-          <div class="project__media" style="--g1:#1e3a8a;--g2:#3b82f6">
-            <svg class="project__art" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12a3 3 0 0 1 3 3v11H7a3 3 0 0 1-3-3V5z"/><path d="M8 9h7M8 13h5"/></svg>
-          </div>
-          <div class="project__body">
-            <h3 class="project__title">Project coming soon</h3>
-            <p class="project__desc">I'll add real projects here soon. Currently focused on DSA, Java, and learning.</p>
-            <ul class="tags" role="list" aria-label="Tech stack"><li>Java</li><li>JavaFX</li><li>MySQL</li></ul>
-            <div class="project__actions">
-              <a class="btn btn--ghost btn--sm" href="https://github.com/yashagarwal5798/yashagarwal5798" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only">: Project coming soon (opens in a new tab)</span></a>
-              <a class="btn btn--primary btn--sm" href="#projects" target="_blank" rel="noopener noreferrer">Live Demo<span class="sr-only">: Project coming soon (opens in a new tab)</span></a>
-            </div>
-          </div>
-        </article>
-      </li>
-
-      <!-- Standard project: Web -->
-      <li class="project-item" data-reveal style="--i:4" data-category="web">
-        <article class="project">
-          <div class="project__media" style="--g1:#0369a1;--g2:#60a5fa">
-            <svg class="project__art" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-8A5.5 5.5 0 0 1 17 8.5a3.5 3.5 0 0 1 .5 9.5H7z"/></svg>
-          </div>
-          <div class="project__body">
-            <h3 class="project__title">Project coming soon</h3>
-            <p class="project__desc">I'll add real projects here soon. Currently focused on DSA, Java, and learning.</p>
-            <ul class="tags" role="list" aria-label="Tech stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>REST API</li></ul>
-            <div class="project__actions">
-              <a class="btn btn--ghost btn--sm" href="https://github.com/yashagarwal5798/yashagarwal5798" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only">: Project coming soon (opens in a new tab)</span></a>
-              <a class="btn btn--primary btn--sm" href="#projects" target="_blank" rel="noopener noreferrer">Live Demo<span class="sr-only">: Project coming soon (opens in a new tab)</span></a>
-            </div>
-          </div>
-        </article>
-      </li>
-
-      <!-- Standard project: ML -->
-      <li class="project-item" data-reveal style="--i:5" data-category="ml">
-        <article class="project">
-          <div class="project__media" style="--g1:#312e81;--g2:#3b82f6">
-            <svg class="project__art" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 15l4-4 3 3 5-6"/></svg>
-          </div>
-          <div class="project__body">
-            <h3 class="project__title">Project coming soon</h3>
-            <p class="project__desc">I'll add real projects here soon. Currently focused on DSA, Java, and learning.</p>
-            <ul class="tags" role="list" aria-label="Tech stack"><li>Python</li><li>scikit-learn</li><li>Pandas</li><li>Streamlit</li></ul>
-            <div class="project__actions">
-              <a class="btn btn--ghost btn--sm" href="https://github.com/yashagarwal5798/yashagarwal5798" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only">: Project coming soon (opens in a new tab)</span></a>
-              <a class="btn btn--primary btn--sm" href="#projects" target="_blank" rel="noopener noreferrer">Live Demo<span class="sr-only">: Project coming soon (opens in a new tab)</span></a>
-            </div>
-          </div>
-        </article>
-      </li>
     </ul>
-
-    <p class="projects__empty" hidden data-project-empty>No projects match your search. Try another keyword or category.</p>
-
-    <div class="projects__more" data-reveal style="--i:2">
-      <a class="btn btn--ghost" href="https://github.com/yashagarwal5798?tab=repositories" target="_blank" rel="noopener noreferrer">
-        View All Projects<span class="sr-only"> on GitHub (opens in a new tab)</span>
-        <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-    </div>
-
   </div>
 </section>
 
@@ -404,253 +394,155 @@
     <header class="section-header" data-reveal>
       <p class="section-eyebrow">Tech stack &amp; skills</p>
       <h2 class="section-title" id="skills-title">Tools I <span class="gradient-text">work with</span></h2>
-      <p class="section-subtitle">The languages, frameworks and tools I use to design, build and ship — with an honest look at how comfortable I am in each.</p>
+      <p class="section-subtitle">Languages, core CS, tools and soft skills I use while learning and building.</p>
     </header>
 
-    <!-- Technology counter -->
-    <dl class="stats" data-reveal style="--i:1">
-      <div class="stat stat--main"><dt>Technologies</dt><dd><span data-stat="all">0</span></dd></div>
-      <div class="stat"><dt>Advanced</dt><dd><span data-stat="advanced">0</span></dd></div>
-      <div class="stat"><dt>Intermediate</dt><dd><span data-stat="intermediate">0</span></dd></div>
-      <div class="stat"><dt>Beginner</dt><dd><span data-stat="beginner">0</span></dd></div>
-    </dl>
+    <ul class="cat-grid" role="list">
 
-    <!-- Toolbar -->
-    <div class="toolbar" data-reveal style="--i:2">
-      <div class="toolbar__filters" role="group" aria-label="Filter technologies by category">
-        <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
-        <button class="chip" type="button" data-filter="programming" aria-pressed="false">Programming</button>
-        <button class="chip" type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
-        <button class="chip" type="button" data-filter="backend" aria-pressed="false">Backend</button>
-        <button class="chip" type="button" data-filter="database" aria-pressed="false">Database</button>
-        <button class="chip" type="button" data-filter="ai" aria-pressed="false">AI &amp; Data Science</button>
-        <button class="chip" type="button" data-filter="tools" aria-pressed="false">Tools</button>
-      </div>
-      <div class="search">
-        <label class="sr-only" for="skill-search">Search technologies</label>
-        <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-        <input class="search__input" id="skill-search" type="search" placeholder="Search technologies…" autocomplete="off" data-skill-search>
-      </div>
-    </div>
-    <p class="skills__status" role="status" aria-live="polite" data-skill-status></p>
+      <li class="cat-item" data-reveal style="--i:1" data-category="languages">
+        <article class="cat" data-glow aria-labelledby="cat-languages">
+          <header class="cat__head">
+            <span class="cat__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3l-6 9 6 9h8l6-9-6-9H8z"/></svg></span>
+            <h3 class="cat__title" id="cat-languages">Languages</h3>
+          </header>
+          <ul class="skill-list" role="list">
+            <li class="skill" data-level="intermediate" data-name="java">
+              <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="J"></span>
+              <span class="skill__name">Java</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
+            </li>
+            <li class="skill" data-level="intermediate" data-name="python">
+              <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="P"></span>
+              <span class="skill__name">Python</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
+            </li>
+            <li class="skill" data-level="beginner" data-name="c">
+              <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="C"></span>
+              <span class="skill__name">C</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Beginner</span></span>
+            </li>
+          </ul>
+        </article>
+      </li>
 
-    <ul class="cat-grid" role="list" data-skill-grid>
-      <li class="cat-item" data-reveal style="--i:2" data-category="programming">
-        <article class="cat" data-glow aria-labelledby="cat-programming">
+      <li class="cat-item" data-reveal style="--i:2" data-category="fullstack">
+        <article class="cat" data-glow aria-labelledby="cat-fullstack">
           <header class="cat__head">
-            <span class="cat__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></span>
-            <h3 class="cat__title" id="cat-programming">Programming</h3>
-            <span class="cat__count" data-cat-count>4</span>
+            <span class="cat__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></span>
+            <h3 class="cat__title" id="cat-fullstack">Full-Stack</h3>
           </header>
           <ul class="skill-list" role="list">
-          <li class="skill" data-level="advanced" data-name="java">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="J"></span>
-            <span class="skill__name">Java</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Advanced</span></span>
-          </li>
-          <li class="skill" data-level="intermediate" data-name="python">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="P"></span>
-            <span class="skill__name">Python</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
-          <li class="skill" data-level="intermediate" data-name="c++">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="C"></span>
-            <span class="skill__name">C++</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
-          <li class="skill" data-level="intermediate" data-name="javascript">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="J"></span>
-            <span class="skill__name">JavaScript</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
+            <li class="skill" data-level="intermediate" data-name="html5">
+              <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="H"></span>
+              <span class="skill__name">HTML</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
+            </li>
+            <li class="skill" data-level="intermediate" data-name="css3">
+              <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="C"></span>
+              <span class="skill__name">CSS</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
+            </li>
+            <li class="skill" data-level="intermediate" data-name="javascript">
+              <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="JS"></span>
+              <span class="skill__name">JavaScript</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
+            </li>
+            <li class="skill" data-level="beginner" data-name="mongodb">
+              <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="M"></span>
+              <span class="skill__name">MongoDB</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Beginner</span></span>
+            </li>
+            <li class="skill" data-level="beginner" data-name="mysql">
+              <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="SQL"></span>
+              <span class="skill__name">MySQL</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Beginner</span></span>
+            </li>
           </ul>
         </article>
       </li>
-      <li class="cat-item" data-reveal style="--i:3" data-category="frontend">
-        <article class="cat" data-glow aria-labelledby="cat-frontend">
+
+      <li class="cat-item" data-reveal style="--i:3" data-category="corecs">
+        <article class="cat" data-glow aria-labelledby="cat-corecs">
           <header class="cat__head">
-            <span class="cat__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></span>
-            <h3 class="cat__title" id="cat-frontend">Frontend</h3>
-            <span class="cat__count" data-cat-count>4</span>
+            <span class="cat__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <h3 class="cat__title" id="cat-corecs">Core CS</h3>
           </header>
           <ul class="skill-list" role="list">
-          <li class="skill" data-level="advanced" data-name="html5">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="H"></span>
-            <span class="skill__name">HTML5</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Advanced</span></span>
-          </li>
-          <li class="skill" data-level="advanced" data-name="css3">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="C"></span>
-            <span class="skill__name">CSS3</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Advanced</span></span>
-          </li>
-          <li class="skill" data-level="intermediate" data-name="react">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="R"></span>
-            <span class="skill__name">React</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
-          <li class="skill" data-level="intermediate" data-name="tailwind css">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="T"></span>
-            <span class="skill__name">Tailwind CSS</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
+            <li class="skill" data-level="intermediate" data-name="sql">
+              <span class="skill__name">SQL</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
+            </li>
+            <li class="skill" data-level="intermediate" data-name="dsa">
+              <span class="skill__name">DSA</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Active</span></span>
+            </li>
+            <li class="skill" data-level="beginner" data-name="os">
+              <span class="skill__name">OS</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Learning</span></span>
+            </li>
+            <li class="skill" data-level="beginner" data-name="cn">
+              <span class="skill__name">CN</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Learning</span></span>
+            </li>
           </ul>
         </article>
       </li>
-      <li class="cat-item" data-reveal style="--i:4" data-category="backend">
-        <article class="cat" data-glow aria-labelledby="cat-backend">
-          <header class="cat__head">
-            <span class="cat__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></span>
-            <h3 class="cat__title" id="cat-backend">Backend</h3>
-            <span class="cat__count" data-cat-count>3</span>
-          </header>
-          <ul class="skill-list" role="list">
-          <li class="skill" data-level="intermediate" data-name="node.js">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="N"></span>
-            <span class="skill__name">Node.js</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
-          <li class="skill" data-level="intermediate" data-name="express">
-            <span class="icon icon--mono"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="E"></span>
-            <span class="skill__name">Express</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
-          <li class="skill" data-level="beginner" data-name="flask">
-            <span class="icon icon--mono"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flask/flask-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="F"></span>
-            <span class="skill__name">Flask</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Beginner</span></span>
-          </li>
-          </ul>
-        </article>
-      </li>
-      <li class="cat-item" data-reveal style="--i:2" data-category="database">
-        <article class="cat" data-glow aria-labelledby="cat-database">
-          <header class="cat__head">
-            <span class="cat__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>
-            <h3 class="cat__title" id="cat-database">Database</h3>
-            <span class="cat__count" data-cat-count>3</span>
-          </header>
-          <ul class="skill-list" role="list">
-          <li class="skill" data-level="intermediate" data-name="mysql">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="M"></span>
-            <span class="skill__name">MySQL</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
-          <li class="skill" data-level="intermediate" data-name="mongodb">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="M"></span>
-            <span class="skill__name">MongoDB</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
-          <li class="skill" data-level="beginner" data-name="postgresql">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="P"></span>
-            <span class="skill__name">PostgreSQL</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Beginner</span></span>
-          </li>
-          </ul>
-        </article>
-      </li>
-      <li class="cat-item" data-reveal style="--i:3" data-category="ai">
-        <article class="cat" data-glow aria-labelledby="cat-ai">
-          <header class="cat__head">
-            <span class="cat__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span>
-            <h3 class="cat__title" id="cat-ai">AI &amp; Data Science</h3>
-            <span class="cat__count" data-cat-count>4</span>
-          </header>
-          <ul class="skill-list" role="list">
-          <li class="skill" data-level="intermediate" data-name="numpy">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="N"></span>
-            <span class="skill__name">NumPy</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
-          <li class="skill" data-level="intermediate" data-name="pandas">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="P"></span>
-            <span class="skill__name">Pandas</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
-          <li class="skill" data-level="intermediate" data-name="scikit-learn">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/scikitlearn/scikitlearn-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="s"></span>
-            <span class="skill__name">scikit-learn</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
-          <li class="skill" data-level="intermediate" data-name="jupyter">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jupyter/jupyter-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="J"></span>
-            <span class="skill__name">Jupyter</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
-          </ul>
-        </article>
-      </li>
+
       <li class="cat-item" data-reveal style="--i:4" data-category="tools">
         <article class="cat" data-glow aria-labelledby="cat-tools">
           <header class="cat__head">
-            <span class="cat__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.4 2.4-2.6-.6-.6-2.6 2.6-2.2z"/></svg></span>
+            <span class="cat__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
             <h3 class="cat__title" id="cat-tools">Tools</h3>
-            <span class="cat__count" data-cat-count>4</span>
           </header>
           <ul class="skill-list" role="list">
-          <li class="skill" data-level="advanced" data-name="git">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="G"></span>
-            <span class="skill__name">Git</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Advanced</span></span>
-          </li>
-          <li class="skill" data-level="advanced" data-name="github">
-            <span class="icon icon--mono"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="G"></span>
-            <span class="skill__name">GitHub</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Advanced</span></span>
-          </li>
-          <li class="skill" data-level="advanced" data-name="vs code">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="V"></span>
-            <span class="skill__name">VS Code</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Advanced</span></span>
-          </li>
-          <li class="skill" data-level="intermediate" data-name="postman">
-            <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="P"></span>
-            <span class="skill__name">Postman</span>
-            <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
-          </li>
+            <li class="skill" data-level="intermediate" data-name="git">
+              <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="G"></span>
+              <span class="skill__name">Git</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
+            </li>
+            <li class="skill" data-level="intermediate" data-name="github">
+              <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="GH"></span>
+              <span class="skill__name">GitHub</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
+            </li>
+            <li class="skill" data-level="intermediate" data-name="vscode">
+              <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="VS"></span>
+              <span class="skill__name">VS Code</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
+            </li>
+            <li class="skill" data-level="beginner" data-name="docker">
+              <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="D"></span>
+              <span class="skill__name">Docker</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Beginner</span></span>
+            </li>
           </ul>
         </article>
       </li>
+
+      <li class="cat-item" data-reveal style="--i:5" data-category="soft">
+        <article class="cat" data-glow aria-labelledby="cat-soft">
+          <header class="cat__head">
+            <span class="cat__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+            <h3 class="cat__title" id="cat-soft">Soft skills</h3>
+          </header>
+          <ul class="skill-list" role="list">
+            <li class="skill" data-level="advanced" data-name="problem-solving">
+              <span class="skill__name">Problem solving</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Strong</span></span>
+            </li>
+            <li class="skill" data-level="intermediate" data-name="time-management">
+              <span class="skill__name">Time management</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Intermediate</span></span>
+            </li>
+            <li class="skill" data-level="intermediate" data-name="leadership">
+              <span class="skill__name">Leadership</span>
+              <span class="skill__level"><span class="skill__bars" aria-hidden="true"><i></i><i></i><i></i></span><span>Growing</span></span>
+            </li>
+          </ul>
+        </article>
+      </li>
+
     </ul>
-    <p class="skills__empty" hidden data-skill-empty>No technologies match your search. Try another keyword or category.</p>
-
-    <!-- Currently learning -->
-    <div class="learning" aria-labelledby="learning-title">
-      <h3 class="learning__title" id="learning-title" data-reveal><span class="pulse" aria-hidden="true"></span>Currently learning</h3>
-      <ul class="learning__grid" role="list">
-        <li class="learn" data-reveal style="--i:1">
-          <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="S"></span>
-          <div class="learn__body">
-            <p class="learn__name">Spring Boot <span class="learn__note">REST APIs &amp; JPA</span></p>
-            <div class="progress" role="progressbar" aria-label="Spring Boot learning progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="35">
-              <span class="progress__bar" style="--p:35%"></span>
-            </div>
-          </div>
-          <span class="learn__pct">35%</span>
-        </li>
-        <li class="learn" data-reveal style="--i:2">
-          <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tensorflow/tensorflow-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="T"></span>
-          <div class="learn__body">
-            <p class="learn__name">TensorFlow <span class="learn__note">Neural networks</span></p>
-            <div class="progress" role="progressbar" aria-label="TensorFlow learning progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25">
-              <span class="progress__bar" style="--p:25%"></span>
-            </div>
-          </div>
-          <span class="learn__pct">25%</span>
-        </li>
-        <li class="learn" data-reveal style="--i:3">
-          <span class="icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="" width="28" height="28" loading="lazy" decoding="async" data-fallback="D"></span>
-          <div class="learn__body">
-            <p class="learn__name">Docker <span class="learn__note">Containers &amp; Compose</span></p>
-            <div class="progress" role="progressbar" aria-label="Docker learning progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45">
-              <span class="progress__bar" style="--p:45%"></span>
-            </div>
-          </div>
-          <span class="learn__pct">45%</span>
-        </li>
-      </ul>
-    </div>
-
   </div>
 </section>
 
@@ -770,162 +662,79 @@
     <header class="section-header" data-reveal>
       <p class="section-eyebrow">Achievements &amp; certifications</p>
       <h2 class="section-title" id="ach-title">Milestones <span class="gradient-text">along the way</span></h2>
-      <p class="section-subtitle">Streaks, shipped work and certifications that mark steady progress — the numbers behind the projects.</p>
+      <p class="section-subtitle">Internship, LeetCode consistency, workshops and certifications — proof of steady progress.</p>
     </header>
 
-    <!-- Achievement cards -->
-    <!-- SAMPLE VALUES: replace these numbers with your own (data-count), or delete cards you do not need -->
-    <ul class="ach-grid" role="list">
-      <li class="ach" data-reveal style="--i:0">
-        <span class="ach__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c1 3-2 4.5-2 8a3 3 0 0 0 6 0c0-1-.5-2-1-2.5C17.5 9.5 19 11.5 19 14a7 7 0 0 1-14 0c0-4.5 4-6 7-11z"/></svg></span>
-        <p class="ach__value"><span data-count="45" data-suffix="">45</span> <span class="ach__unit">days</span></p>
-        <h3 class="ach__label">LeetCode Streak</h3>
-        <p class="ach__meta">Longest run of daily solves</p>
-      </li>
-      <li class="ach" data-reveal style="--i:1">
-        <span class="ach__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg></span>
-        <p class="ach__value"><span data-count="350" data-suffix="+">350+</span></p>
-        <h3 class="ach__label">Problems Solved</h3>
-        <p class="ach__meta">All-time, across every difficulty</p>
-      </li>
-      <li class="ach" data-reveal style="--i:2">
-        <span class="ach__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M3 12h5.5M15.5 12H21"/></svg></span>
-        <p class="ach__value"><span data-count="1200" data-suffix="+">1,200+</span></p>
-        <h3 class="ach__label">GitHub Contributions</h3>
-        <p class="ach__meta">All-time total since joining GitHub</p>
-      </li>
-      <li class="ach" data-reveal style="--i:0">
-        <span class="ach__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5h18v11H3zM8 21l4-5 4 5M12 16v-0"/></svg></span>
-        <p class="ach__value"><span data-count="8" data-suffix="">8</span> <span class="ach__unit">attended</span></p>
-        <h3 class="ach__label">Workshops</h3>
-        <p class="ach__meta">Hands-on technical sessions</p>
-      </li>
-      <li class="ach" data-reveal style="--i:1">
-        <span class="ach__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span>
-        <p class="ach__value"><span data-count="5" data-suffix="">5</span> <span class="ach__unit">joined</span></p>
-        <h3 class="ach__label">Hackathons</h3>
-        <p class="ach__meta">Events you took part in</p>
-      </li>
-      <li class="ach" data-reveal style="--i:2">
-        <span class="ach__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="8" r="2.2"/><path d="M6 8.2v7.6M18 10.2c0 4-6 3-11 6.2"/></svg></span>
-        <p class="ach__value"><span data-count="12" data-suffix="">12</span> <span class="ach__unit">PRs merged</span></p>
-        <h3 class="ach__label">Open Source</h3>
-        <p class="ach__meta">Merged pull requests</p>
-      </li>
-    </ul>
-
-    <!-- Featured achievement -->
-    <article class="feature" data-reveal style="--i:1" aria-labelledby="feature-title">
-      <div class="feature__art" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z"/><path d="M8 6H5a2 2 0 0 0 0 4h3M16 6h3a2 2 0 0 1 0 4h-3M12 13v4M8.5 21h7M10 17h4v4h-4z"/></svg>
-      </div>
-      <div class="feature__body">
-        <p class="feature__badge">Featured achievement</p>
-        <h3 class="feature__title" id="feature-title">LeetCode Consistency</h3>
-        <p class="feature__text">Earned 50-day and 100-day badges on LeetCode while building a strong DSA foundation. — two or three sentences on what you achieved, your role and the outcome.</p>
-        <ul class="feature__facts" role="list">
-          <li><span>Date</span>2026</li>
-          <li><span>Role</span>Java Development Intern</li>
-          <li><span>Scale</span>100</li>
+    <div class="ach-split" data-reveal style="--i:1">
+      <!-- Achievements (numbers + impact) -->
+      <article class="ach-panel" aria-labelledby="ach-panel-title">
+        <h3 class="ach-panel__title" id="ach-panel-title">Achievements</h3>
+        <ul class="ach-panel__list" role="list">
+          <li>
+            <a class="ach-panel__item" href="https://leetcode.com/u/yashagarwal5798/" target="_blank" rel="noopener noreferrer">
+              <span class="ach-panel__main"><strong>50-day</strong> &amp; <strong>100-day</strong> badges on LeetCode</span>
+              <span class="ach-panel__go" aria-hidden="true">↗</span>
+              <span class="sr-only"> (opens in a new tab)</span>
+            </a>
+          </li>
+          <li>
+            <a class="ach-panel__item" href="https://leetcode.com/u/yashagarwal5798/" target="_blank" rel="noopener noreferrer">
+              <span class="ach-panel__main">Active problem solving &amp; contest practice on <strong>LeetCode</strong></span>
+              <span class="ach-panel__go" aria-hidden="true">↗</span>
+              <span class="sr-only"> (opens in a new tab)</span>
+            </a>
+          </li>
+          <li>
+            <a class="ach-panel__item" href="https://github.com/yashagarwal5798" target="_blank" rel="me noopener noreferrer">
+              <span class="ach-panel__main">Building in public on <strong>GitHub</strong></span>
+              <span class="ach-panel__go" aria-hidden="true">↗</span>
+              <span class="sr-only"> (opens in a new tab)</span>
+            </a>
+          </li>
+          <li>
+            <div class="ach-panel__item ach-panel__item--static">
+              <span class="ach-panel__main"><strong>Java Development Internship</strong> — Pinnacle Labs (Jun–Jul 2026)</span>
+            </div>
+          </li>
+          <li>
+            <div class="ach-panel__item ach-panel__item--static">
+              <span class="ach-panel__main"><strong>UnoQ Build Lab</strong> — hackFront India × Arduino @ GLA University</span>
+            </div>
+          </li>
         </ul>
-        <a class="btn btn--primary btn--sm" href="#projects">See the project
-          <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </article>
+      </article>
 
-    <!-- Certificate gallery -->
-    <div class="certs" aria-labelledby="certs-title">
-      <div class="certs__head" data-reveal>
-        <h3 class="certs__title" id="certs-title">Certificates</h3>
-        <p class="certs__count" data-cert-count>3 certificates</p>
-      </div>
-      <ul class="certs__grid" role="list" id="cert-grid" data-cert-grid>
-        <li class="cert-item" data-reveal style="--i:0">
-          <article class="cert" aria-labelledby="cert-1" data-cert>
-            <div class="cert__media" style="--g1:#2d5a3a;--g2:#c4785a">
-              <img src="assets/certificates/pinnacle-preview.jpg" alt="Certificate: Pinnacle Labs Java Internship" loading="lazy" width="640" height="400" onerror="this.style.display='none'">
-            </div>
-            <div class="cert__body">
-              <h4 class="cert__title" id="cert-1">Java Development Internship</h4>
-              <p class="cert__org">Pinnacle Labs</p>
-              <p class="cert__date">15 Jun – 15 Jul 2026</p>
-              <ul class="cert__skills" role="list" aria-label="Skills covered"><li>Java</li><li>Software Development</li><li>Problem Solving</li></ul>
-              <div class="cert__actions">
-                <a class="btn btn--primary btn--sm" href="assets/certificates/pinnacle-java-internship.pdf" target="_blank" rel="noopener noreferrer" data-cert-view>View<span class="sr-only"> certificate: Pinnacle Labs</span></a>
-                <a class="btn btn--ghost btn--sm" href="assets/certificates/pinnacle-java-internship.pdf" download>
-                  <svg class="btn__icon btn__icon--dl" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download<span class="sr-only"> certificate PDF</span>
-                </a>
-              </div>
-            </div>
-          </article>
-        </li>
-        <li class="cert-item" data-reveal style="--i:1">
-          <article class="cert" aria-labelledby="cert-2" data-cert>
-            <div class="cert__media" style="--g1:#4a7c59;--g2:#6b9b7a">
-              <img src="assets/certificates/unoq-build-lab.jpg" alt="Certificate: UnoQ Build Lab" loading="lazy" width="640" height="400">
-            </div>
-            <div class="cert__body">
-              <h4 class="cert__title" id="cert-2">UnoQ Build Lab</h4>
-              <p class="cert__org">hackFront India × Arduino</p>
-              <p class="cert__date">08 Oct 2026 · GLA University</p>
-              <ul class="cert__skills" role="list" aria-label="Skills covered"><li>Hardware</li><li>Hands-on Building</li><li>Problem Solving</li></ul>
-              <div class="cert__actions">
-                <a class="btn btn--primary btn--sm" href="assets/certificates/unoq-build-lab.jpg" target="_blank" rel="noopener noreferrer" data-cert-view>View<span class="sr-only"> certificate: UnoQ Build Lab</span></a>
-                <a class="btn btn--ghost btn--sm" href="assets/certificates/unoq-build-lab.jpg" download>
-                  <svg class="btn__icon btn__icon--dl" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download<span class="sr-only"> certificate</span>
-                </a>
-              </div>
-            </div>
-          </article>
-        </li>
-        <li class="cert-item" data-reveal style="--i:2">
-          <article class="cert" aria-labelledby="cert-3" data-cert>
-            <div class="cert__media" style="--g1:#3d6b4a;--g2:#a8c4b0">
-              <img src="assets/certificates/quizoff-2026.jpg" alt="Certificate: QuizOff 2026 AI Quiz" loading="lazy" width="640" height="400">
-            </div>
-            <div class="cert__body">
-              <h4 class="cert__title" id="cert-3">QuizOff 2026 — India's Biggest AI Quiz</h4>
-              <p class="cert__org">CampusCrew × Unstop</p>
-              <p class="cert__date">19 Jul 2026</p>
-              <ul class="cert__skills" role="list" aria-label="Skills covered"><li>AI</li><li>Quiz</li><li>Analytical Thinking</li></ul>
-              <div class="cert__actions">
-                <a class="btn btn--primary btn--sm" href="assets/certificates/quizoff-2026.jpg" target="_blank" rel="noopener noreferrer" data-cert-view>View<span class="sr-only"> certificate: QuizOff 2026</span></a>
-                <a class="btn btn--ghost btn--sm" href="assets/certificates/quizoff-2026.jpg" download>
-                  <svg class="btn__icon btn__icon--dl" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download<span class="sr-only"> certificate</span>
-                </a>
-              </div>
-            </div>
-          </article>
-        </li>
-      </ul>
-      <div class="certs__more" data-reveal>
-        <button class="btn btn--ghost" type="button" aria-expanded="false" aria-controls="cert-grid" data-cert-toggle data-total="9">
-          <span data-cert-toggle-label>View All Certificates (9)</span>
-          <svg class="btn__icon btn__icon--down" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-      </div>
+      <!-- Certifications -->
+      <article class="ach-panel" aria-labelledby="cert-panel-title">
+        <h3 class="ach-panel__title" id="cert-panel-title">Certifications</h3>
+        <ul class="ach-panel__list" role="list">
+          <li>
+            <a class="ach-panel__item" href="assets/certificates/pinnacle-java-internship.pdf" target="_blank" rel="noopener noreferrer">
+              <span class="ach-panel__main"><strong>Pinnacle Labs</strong> — Java Development Internship</span>
+              <span class="ach-panel__go" aria-hidden="true">↗</span>
+              <span class="sr-only"> View certificate (opens in a new tab)</span>
+            </a>
+          </li>
+          <li>
+            <a class="ach-panel__item" href="assets/certificates/unoq-build-lab.jpg" target="_blank" rel="noopener noreferrer">
+              <span class="ach-panel__main"><strong>UnoQ Build Lab</strong> — hackFront India × Arduino</span>
+              <span class="ach-panel__go" aria-hidden="true">↗</span>
+              <span class="sr-only"> View certificate (opens in a new tab)</span>
+            </a>
+          </li>
+          <li>
+            <a class="ach-panel__item" href="assets/certificates/quizoff-2026.jpg" target="_blank" rel="noopener noreferrer">
+              <span class="ach-panel__main"><strong>QuizOff 2026</strong> — CampusCrew × Unstop (AI Quiz)</span>
+              <span class="ach-panel__go" aria-hidden="true">↗</span>
+              <span class="sr-only"> View certificate (opens in a new tab)</span>
+            </a>
+          </li>
+        </ul>
+        <p class="ach-panel__note">Open any item to view the certificate or profile.</p>
+      </article>
     </div>
 
   </div>
-
-  <!-- Certificate preview dialog (progressive enhancement; View links still work without JS) -->
-  <dialog class="cert-dialog" aria-labelledby="cert-dialog-title" data-cert-dialog>
-    <div class="cert-dialog__panel">
-      <button class="cert-dialog__close" type="button" aria-label="Close preview" data-cert-close>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-      </button>
-      <div class="cert-dialog__media" data-cert-preview></div>
-      <div class="cert-dialog__info">
-        <h3 id="cert-dialog-title" data-cert-d-title>Certificate</h3>
-        <p data-cert-d-meta></p>
-        <ul class="cert__skills" role="list" data-cert-d-skills></ul>
-        <div class="cert__actions">
-          <a class="btn btn--primary btn--sm" target="_blank" rel="noopener noreferrer" data-cert-d-open>Open original<span class="sr-only"> (opens in a new tab)</span></a>
-          <a class="btn btn--ghost btn--sm" download data-cert-d-download>Download</a>
-        </div>
-      </div>
-    </div>
-  </dialog>
 </section>
 
 <section class="section section--end contact" id="contact" aria-labelledby="contact-title" data-contact>
