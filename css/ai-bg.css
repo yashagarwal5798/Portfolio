@@ -1,0 +1,44 @@
+/* AI background layer — does not affect layout, typography, or spacing */
+
+.bg--ai {
+  /* Deep base so content stays readable */
+  background:
+    radial-gradient(900px 500px at 15% 10%, rgba(40, 70, 160, 0.22), transparent 60%),
+    radial-gradient(800px 480px at 85% 25%, rgba(30, 140, 170, 0.16), transparent 55%),
+    radial-gradient(1000px 600px at 50% 100%, rgba(90, 40, 140, 0.18), transparent 55%),
+    #0b0f18;
+}
+
+.bg--ai .bg__blob {
+  /* Soften earthy blobs; canvas + aurora carry the AI look */
+  opacity: 0.12;
+  filter: blur(100px);
+}
+
+.bg--ai .bg__grid {
+  opacity: 0.22;
+  background-image:
+    linear-gradient(rgba(100, 140, 200, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(100, 140, 200, 0.06) 1px, transparent 1px);
+}
+
+.ai-bg__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Static fallback when prefers-reduced-motion */
+.bg--ai-static .bg__blob--a { background: rgba(40, 80, 180, 0.35); }
+.bg--ai-static .bg__blob--b { background: rgba(30, 150, 180, 0.25); }
+.bg--ai-static .bg__blob--c { background: rgba(100, 50, 160, 0.3); }
+
+@media (prefers-reduced-motion: reduce) {
+  .bg--ai .bg__blob {
+    animation: none !important;
+  }
+}
