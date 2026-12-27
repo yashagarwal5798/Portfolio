@@ -43,6 +43,7 @@
   function init() {
     const host = document.querySelector(".bg");
     if (!host) return;
+    if (host.classList.contains("bg--ai")) return;
 
     const reduce =
       (P.utils && typeof P.utils.prefersReducedMotion === "function"
@@ -214,4 +215,16 @@
   }
 
   P.aiBg = { init };
+
+  function autoBoot() {
+    try {
+      if (P.aiBg && !document.querySelector(".ai-bg__canvas") && !document.querySelector(".bg--ai"))
+        P.aiBg.init();
+    } catch (e) {
+      console.warn("[aiBg]", e);
+    }
+  }
+  if (document.readyState === "loading")
+    document.addEventListener("DOMContentLoaded", () => setTimeout(autoBoot, 0));
+  else setTimeout(autoBoot, 0);
 })();
